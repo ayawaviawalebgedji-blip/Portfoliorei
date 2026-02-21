@@ -1,0 +1,633 @@
+/* ============================================
+   RESPONSIVE CSS POUR TOUTES LES PAGES
+   ============================================ */
+
+/* ========== BREAKPOINTS ========== */
+/* 
+   Mobile: < 768px
+   Tablet: 768px - 1024px
+   Desktop: > 1024px
+*/
+
+/* ========== HEADER & NAVIGATION ========== */
+
+@media (max-width: 1024px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px 20px;
+    }
+    
+    .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .nav a {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 10px 0;
+    }
+    
+    .logo {
+        font-size: 1.2rem;
+    }
+    
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .nav {
+        gap: 8px;
+    }
+    
+    .nav a {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav a {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+}
+
+/* ========== PAGE ACCUEIL ========== */
+
+@media (max-width: 1024px) {
+    .home-hero {
+        padding: 60px 20px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-text {
+        font-size: 1rem;
+    }
+    
+    .profile-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        padding: 40px 15px;
+    }
+    
+    .welcome-badge {
+        font-size: 0.85rem;
+        padding: 8px 20px;
+    }
+    
+    .profile-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        font-size: 0.95rem;
+        padding: 0 10px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .hero-socials {
+        flex-direction: row;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .profile-wrapper {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* ========== PAGE À PROPOS ========== */
+
+@media (max-width: 1024px) {
+    .about-content {
+        grid-template-columns: 1fr !important;
+        gap: 40px;
+    }
+    
+    .about-text {
+        order: 2;
+    }
+    
+    .about-image {
+        order: 1;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .about-cards {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .glow-title {
+        font-size: 2.5rem !important;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem !important;
+    }
+    
+    .about-text p {
+        font-size: 0.95rem;
+    }
+    
+    .about-cards {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+    
+    .card-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .glow-title {
+        font-size: 2rem !important;
+    }
+    
+    .about-image {
+        max-width: 100%;
+    }
+}
+
+/* ========== PAGE PROJETS ========== */
+
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: 1fr !important;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .project-image {
+        height: 200px;
+    }
+    
+    .project-content {
+        padding: 20px;
+    }
+    
+    .project-title {
+        font-size: 1.3rem;
+    }
+    
+    .project-description {
+        font-size: 0.95rem;
+    }
+    
+    .tech-badges {
+        gap: 6px;
+    }
+    
+    .badge {
+        font-size: 0.8rem;
+        padding: 5px 12px;
+    }
+    
+    .project-actions {
+        flex-direction: column;
+    }
+    
+    .btn-code,
+    .btn-demo {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-image {
+        height: 180px;
+    }
+    
+    .project-content {
+        padding: 15px;
+    }
+}
+
+/* ========== PAGE COMPÉTENCES ========== */
+
+@media (max-width: 1024px) {
+    .skills-grid {
+        grid-template-columns: 1fr !important;
+        gap: 25px;
+    }
+    
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .skill-category {
+        padding: 25px;
+    }
+    
+    .category-title {
+        font-size: 1.3rem;
+    }
+    
+    .skill-badge {
+        font-size: 0.9rem;
+        padding: 8px 14px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.9rem;
+    }
+    
+    .stat-item {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-container {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .skill-badge {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+}
+
+/* ========== PAGE CONTACT ========== */
+
+@media (max-width: 1024px) {
+    .contact-content {
+        grid-template-columns: 1fr !important;
+        gap: 30px;
+    }
+    
+    .info-container {
+        order: 2;
+    }
+    
+    .form-container {
+        order: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-card {
+        padding: 20px;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .form-container {
+        padding: 25px;
+    }
+    
+    .form-title {
+        font-size: 1.5rem;
+    }
+    
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    
+    .form-group input,
+    .form-group textarea {
+        padding: 12px 16px;
+        font-size: 0.95rem;
+    }
+    
+    .submit-btn {
+        padding: 14px 25px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-card {
+        padding: 15px;
+    }
+    
+    .form-container {
+        padding: 20px;
+    }
+    
+    .contact-card h3 {
+        font-size: 1rem;
+    }
+    
+    .contact-card p {
+        font-size: 0.9rem;
+    }
+}
+
+/* ========== PAGE ÉDUCATION ========== */
+
+@media (max-width: 1024px) {
+    .education-content {
+        grid-template-columns: 1fr !important;
+        gap: 40px;
+    }
+    
+    .education-image {
+        position: relative !important;
+        top: 0 !important;
+        max-width: 500px;
+        margin: 0 auto;
+        order: 1;
+    }
+    
+    .timeline-container {
+        order: 2;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline-container {
+        padding-left: 30px;
+    }
+    
+    .timeline-dot {
+        left: -37px;
+        width: 16px;
+        height: 16px;
+    }
+    
+    .timeline-content {
+        padding: 20px;
+    }
+    
+    .timeline-title {
+        font-size: 1.2rem;
+    }
+    
+    .timeline-description {
+        font-size: 0.95rem;
+    }
+    
+    .cv-card {
+        padding: 30px 20px;
+    }
+    
+    .cv-title {
+        font-size: 1.6rem;
+    }
+    
+    .cv-description {
+        font-size: 1rem;
+    }
+    
+    .form-group-inline {
+        flex-direction: column;
+    }
+    
+    .password-input,
+    .unlock-btn {
+        width: 100%;
+    }
+    
+    .cv-actions {
+        flex-direction: column;
+    }
+    
+    .cv-btn {
+        width: 100%;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .education-image {
+        max-width: 100%;
+    }
+    
+    .timeline-year {
+        font-size: 0.85rem;
+        padding: 4px 12px;
+    }
+    
+    .timeline-title {
+        font-size: 1.1rem;
+    }
+    
+    .timeline-institution {
+        font-size: 0.9rem;
+    }
+    
+    .tag {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+    }
+    
+    .cv-card {
+        padding: 25px 15px;
+    }
+    
+    .cv-icon {
+        font-size: 3rem;
+    }
+    
+    .cv-title {
+        font-size: 1.4rem;
+    }
+}
+
+/* ========== FOOTER ========== */
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 30px 20px;
+    }
+    
+    .copyright {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 25px 15px;
+    }
+    
+    .copyright {
+        font-size: 0.85rem;
+    }
+}
+
+/* ========== MODALES & OVERLAYS ========== */
+
+@media (max-width: 768px) {
+    .modal-content {
+        max-width: 95%;
+        max-height: 85vh;
+    }
+    
+    .modal-close {
+        top: 15px;
+        right: 15px;
+        font-size: 40px;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* ========== UTILITAIRES GLOBAUX ========== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .about-section,
+    .contact-section,
+    .skills-section,
+    .projects-section,
+    .education-section {
+        padding: 40px 15px !important;
+    }
+    
+    /* Désactiver les animations 3D complexes sur mobile pour les performances */
+    .card:hover,
+    .contact-card:hover,
+    .achievement-card:hover,
+    .skill-category:hover {
+        transform: translateY(-5px) !important;
+    }
+    
+    /* Simplifier les effets de parallaxe sur mobile */
+    .profile-img,
+    .edu-image {
+        transform: none !important;
+    }
+}
+
+/* ========== TOUCH OPTIMIZATIONS ========== */
+
+@media (hover: none) and (pointer: coarse) {
+    /* Augmenter les zones de touch sur mobile */
+    .btn,
+    .nav a,
+    .submit-btn,
+    .unlock-btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Désactiver les effets hover qui ne fonctionnent pas bien sur touch */
+    .card:hover,
+    .btn:hover,
+    .skill-badge:hover {
+        transform: none !important;
+    }
+    
+    /* Remplacer par des effets active (tap) */
+    .btn:active,
+    .submit-btn:active {
+        transform: scale(0.95);
+    }
+}
+
+/* ========== ORIENTATION LANDSCAPE SUR MOBILE ========== */
+
+@media (max-width: 768px) and (orientation: landscape) {
+    .home-hero {
+        padding: 30px 15px;
+    }
+    
+    .profile-wrapper {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-text {
+        font-size: 0.9rem;
+    }
+}
+
+/* ========== TRÈS PETITS ÉCRANS ========== */
+
+@media (max-width: 360px) {
+    .glow-title {
+        font-size: 1.8rem !important;
+    }
+    
+    .section-subtitle {
+        font-size: 0.9rem !important;
+    }
+    
+    .nav a {
+        font-size: 0.75rem;
+        padding: 4px 8px;
+    }
+    
+    .btn {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}

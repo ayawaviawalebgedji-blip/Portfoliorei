@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Éducation | Reine</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="mobile-menu.css">
+</head>
+<body>
+<div class="page-transition">
+  <header class="header">
+    <div class="header-inner">
+      <!-- LOGO -->
+      <div class="logo">
+        <span class="logo-icon"></span>
+        <span class="logo-text">Reine Dev</span>
+      </div>
+      <!-- NAVIGATION -->
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="projets.html">Projets</a>
+        <a href="competences.html">Compétences</a>
+        <a href="education.html" class="active">Éducation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="education-section">
+    <div class="container">
+      <!-- En-tête -->
+      <div class="about-header">
+        <h1 class="glow-title">Mon Parcours Académique</h1>
+        <p class="section-subtitle">
+          Formation et évolution dans le domaine du développement web et de l'informatique
+        </p>
+      </div>
+
+      <!-- Contenu principal avec image et timeline -->
+      <div class="education-content">
+        
+        <!-- Image à gauche -->
+        <div class="education-image">
+          <div class="image-wrapper">
+            <img src="educ.jpeg" alt="Parcours académique" class="edu-image">
+            <div class="image-overlay">
+              <div class="overlay-icon">🎓</div>
+              <p class="overlay-text">En formation initiale</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline à droite -->
+        <div class="timeline-container">
+          
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2025 - 2026</div>
+              <h3 class="timeline-title">Licence 3 en Informatique de Gestion</h3>
+              <p class="timeline-institution">IUT Université de Parakou, Bénin</p>
+              <p class="timeline-description">
+                Spécialisation en développement web et conception de solutions numériques. 
+                Apprentissage approfondi des technologies frontend et backend, UML, et gestion de projets.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Développement Web</span>
+                <span class="tag">UML</span>
+                <span class="tag">Base de données</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2-->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2024 - 2025</div>
+              <h3 class="timeline-title">Licence 2 en Informatique de Gestion</h3>
+              <p class="timeline-institution">IUT Université de Parakou, Bénin</p>
+              <p class="timeline-description">
+                Apprentissage intensif de HTML, CSS, JavaScript,langage C++,
+                 React et Node.js.
+                 Réalisation de plusieurs projets pratiques .
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">React</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2023 - 2024</div>
+              <h3 class="timeline-title">Licence 1 en Informatique de Gestion</h3>
+              <p class="timeline-institution">IUT Université de Parakou, Bénin</p>
+              <p class="timeline-description">
+                Apprentissage intensif de HTML, CSS, langage C , bases en Algorithme, en logique des prédicat et en comtabilité. 
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">Langage C</span>
+                <span class="tag">Comptabilité</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2022 - 2023</div>
+              <h3 class="timeline-title">Baccalauréat Scientifique</h3>
+              <p class="timeline-institution">Collège de Natitingou, Bénin</p>
+              <p class="timeline-description">
+                Diplôme obtenu avec mention. Spécialisation en mathématiques et sciences physiques.
+                Développement d'une forte base en logique et résolution de problèmes.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Mathématiques</span>
+                <span class="tag">Sciences</span>
+                <span class="tag">Anglais & Littérature</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Section CV protégé -->
+      <div class="cv-section">
+        <div class="cv-card">
+          <div class="cv-icon">📄</div>
+          <h2 class="cv-title">Mon CV Détaillé</h2>
+          <p class="cv-description">
+            Accédez à mon curriculum vitae complet en format PDF. 
+            Ce document contient des informations détaillées sur mon parcours, mes compétences et mes réalisations.
+          </p>
+          
+          <!-- Formulaire de mot de passe -->
+          <div class="cv-access" id="cvAccess">
+            <div class="lock-icon">🔒</div>
+            <p class="access-text">Ce contenu est protégé</p>
+            <form class="password-form" id="passwordForm">
+              <div class="form-group-inline">
+                <input 
+                  type="password" 
+                  id="cvPassword" 
+                  placeholder="Entrez le mot de passe" 
+                  class="password-input"
+                  required
+                >
+                <button type="submit" class="unlock-btn">
+                  Déverrouiller
+                </button>
+              </div>
+              <p class="password-hint">💡 Astuce : Contactez-moi pour obtenir le mot de passe</p>
+            </form>
+          </div>
+
+          <!-- Contenu déverrouillé (caché par défaut) -->
+          <div class="cv-unlocked" id="cvUnlocked" style="display: none;">
+            <div class="success-icon">✅</div>
+            <p class="success-text">Accès autorisé !</p>
+            
+            <div class="cv-preview">
+              <div class="preview-header">
+                <span class="file-icon">📑</span>
+                <div class="file-info">
+                  <h4>CV_Reine_Awalegbedji.pdf</h4>
+                  <p>Document PDF • 2.4 MB</p>
+                </div>
+              </div>
+              
+              <div class="cv-actions">
+                <a href="cv-reine-awalegbedji.pdf" target="_blank" class="cv-btn view-btn" id="viewBtn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                  Visualiser
+                </a>
+                
+                <a href="cv-reine-awalegbedji.pdf" download="CV_Reine_Awalegbedji.pdf" class="cv-btn download-btn" id="downloadBtn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  Télécharger
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications / Réalisations -->
+      <div class="achievements-section">
+        <h2 class="section-heading">Certifications & Réalisations</h2>
+        
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <div class="achievement-icon">🏆</div>
+            <h3>Projets académiques</h3>
+            <p>Plus de 20 projets réalisés durant la formation</p>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">💻</div>
+            <h3>Apprentissage OpenClassroom</h3>
+            <p>Participation et suivi des cours sur la plateforme</p>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">📚</div>
+            <h3>Formation continue</h3>
+            <p>Apprentissage constant des nouvelles technologies</p>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">🎯</div>
+            <h3>Spécialisation</h3>
+            <p>Focus sur le développement Full Stack moderne</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="pulse-dot"></div>
+    <p class="copyright">
+      <span class="glow-dot"></span>
+      © 2026 Reine AWALEGBEDJI. Tous droits réservés.
+    </p>
+  </footer>
+
+</div>
+<script src="education.js"></script>
+<script src="theme.js"></script>
+<script src="mobile-menu.js"></script>
+</body>
+</html>
